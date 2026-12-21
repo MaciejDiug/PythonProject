@@ -1041,3 +1041,4 @@ def zloz_zamowienie(uzytkownik, produkt, ilosc):
 
     return koszt
 
+# Test nauki Git
