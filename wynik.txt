@@ -1,3 +1,5 @@
 Uczę się Git i GitHub.
 
 To jest zmiana na galezi testy-api.
+
+Kolejna zmiana na galezi testy-api.
