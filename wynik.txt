@@ -4,3 +4,5 @@ To jest zmiana na galezi testy-api.
 
 To jest zmiana na galezi master.
 Kolejna zmiana na galezi testy-api.
+
+Przykładowa zmiana do Pull Request.
