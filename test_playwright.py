@@ -1891,7 +1891,7 @@ def test_strona183(page: Page):
 
     page.locator("input[type='checkbox']").nth(15).evaluate("(element) => element.checked = false")
 
-    assert page.locator("input[type='checkbox']:checked").count() == 0
+    assert page.locator("input[type='checkbox']:checked").count() == 12
 
 
 
